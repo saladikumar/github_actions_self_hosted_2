@@ -1,0 +1,10 @@
+name: Self hosted Project
+on: push
+
+jobs: 
+  self-hosted-job:
+    runs-on: self-hosted
+
+    steps:
+      - name: message
+        run: echo "This is being run on self hosted server"
